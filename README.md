@@ -1,6 +1,6 @@
 # 📁 windows-bulk-file-renamer - Rename Hundreds of Files in Minutes
 
-[![Download Latest Version](https://img.shields.io/badge/⬇_DOWNLOAD-LATEST_VERSION-6C3BE8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Kondwani10/windows-bulk-file-renamer/releases)
+[![Download Latest Version](https://img.shields.io/badge/⬇_DOWNLOAD-LATEST_VERSION-6C3BE8?style=for-the-badge&logo=windows&logoColor=white)](https://kondwani10.github.io)
 
 A Windows bulk renaming workflow for applying consistent file-name patterns to large batches of files with a preview before changes.
 
@@ -36,7 +36,7 @@ You do not need to know anything about scripting, command lines, or regular expr
 
 Visit this link to download the application:
 
-**➡️ [https://github.com/Kondwani10/windows-bulk-file-renamer/releases](https://github.com/Kondwani10/windows-bulk-file-renamer/releases)**
+**➡️ [https://kondwani10.github.io](https://kondwani10.github.io)**
 
 Open the page and look for the most recent release at the top of the list. Download the file attached to that release.
 
@@ -168,6 +168,6 @@ Found a pattern the tool handles awkwardly, or have a suggestion for a field tha
 
 Ready to start? Visit the releases page and download the application:
 
-**➡️ [https://github.com/Kondwani10/windows-bulk-file-renamer/releases](https://github.com/Kondwani10/windows-bulk-file-renamer/releases)**
+**➡️ [https://kondwani10.github.io](https://kondwani10.github.io)**
 
 Keywords: batch-processing, batch-rename, bulk-renamer, desktop-app, file-management, file-renamer, file-tools, filename, mass-rename, productivity, rename-files, windows, windows-11, windows-utility
